@@ -10,7 +10,7 @@ body:
   - type: input
     id: versao
     attributes:
-      label: Versão do safelayer editor
+      label: Versão da Safelayer Creatives
       description: Configurações → Sobre
       placeholder: "1.0.56"
     validations:
@@ -19,7 +19,7 @@ body:
     id: software
     attributes:
       label: Software
-      options: [safelayer imagem, safelayer vídeo, safelayer motion, safelayer marca, Tela inicial / instalação]
+      options: [Safelayer Stroke, Safelayer Cut, Safelayer Motion, Safelayer Mark, Tela inicial / instalação]
     validations:
       required: true
   - type: dropdown
@@ -39,7 +39,7 @@ body:
     attributes:
       label: Passo a passo
       placeholder: |
-        1. Abri o safelayer vídeo
+        1. Abri o Safelayer Cut
         2. Importei um MP4 de 4K
         3. Cliquei em Exportar vídeo
     validations:

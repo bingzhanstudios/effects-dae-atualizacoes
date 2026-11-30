@@ -1,5 +1,5 @@
 name: Sugestão
-description: Uma ideia para melhorar o safelayer editor
+description: Uma ideia para melhorar a Safelayer Creatives
 labels: [sugestão]
 body:
   - type: markdown
@@ -9,7 +9,7 @@ body:
     id: software
     attributes:
       label: Software
-      options: [safelayer imagem, safelayer vídeo, safelayer motion, safelayer marca, Todos]
+      options: [Safelayer Stroke, Safelayer Cut, Safelayer Motion, Safelayer Mark, Todos]
     validations:
       required: true
   - type: textarea

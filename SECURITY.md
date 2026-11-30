@@ -1,6 +1,6 @@
 # Segurança
 
-Levamos a sério a segurança do safelayer editor e de tudo o que publicamos neste repositório: os instaladores, o app portátil, o pacote de IA baixado sob demanda e o sistema de atualização automática.
+Levamos a sério a segurança da Safelayer Creatives e de tudo o que publicamos neste repositório: os instaladores, o app portátil, o pacote de IA baixado sob demanda e o sistema de atualização automática.
 
 Se você acha que encontrou uma falha de segurança, conte para nós como descrito abaixo.
 
@@ -15,7 +15,7 @@ Respondemos em até **3 dias úteis**. Se não tiver resposta nesse prazo, comen
 Mande o que conseguir destas informações; elas nos ajudam a entender e corrigir mais rápido:
 
 - Tipo da falha (ex.: atualização falsa aceita, arquivo do pacote de IA trocado, execução de código ao abrir um projeto)
-- Versão do safelayer editor e do Windows
+- Versão da Safelayer Creatives e do Windows
 - Instalador ou portátil
 - Onde acontece (qual software, qual tela, qual arquivo)
 - Alguma configuração especial necessária para reproduzir
