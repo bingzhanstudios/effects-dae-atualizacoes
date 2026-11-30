@@ -65,7 +65,7 @@ Ele instala só para o seu usuário (não pede administrador), cria o atalho no 
 
 #### Portátil
 
-Para rodar sem instalar (pendrive, computador sem permissão para instalar), baixe o `safelayer-editor-<versão>-windows-10-e-11-portatil.exe` na página da [versão mais nova](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest), em **Assets**, e abra.
+Para rodar sem instalar (pendrive, computador sem permissão para instalar), baixe o `sfl-creatives-<versão>-windows-10-e-11-portatil.exe` na página da [versão mais nova](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest), em **Assets**, e abra.
 
 > [!IMPORTANT]
 > O portátil **não se atualiza sozinho**: ele avisa quando sai uma versão nova e leva você à página de download.
@@ -76,28 +76,28 @@ Na página da [versão mais nova](https://github.com/bingzhanstudios/effects-dae
 
 #### AppImage (qualquer distribuição, recomendado)
 
-Baixe o `safelayer-editor-<versão>-linux.AppImage`, dê permissão de execução e abra:
+Baixe o `sfl-creatives-<versão>-linux.AppImage` (até a 1.0.57, `safelayer-editor-<versão>-linux.AppImage`), dê permissão de execução e abra:
 
 ```sh
-chmod +x safelayer-editor-*-linux.AppImage
-./safelayer-editor-*-linux.AppImage
+chmod +x *-linux.AppImage
+./*-linux.AppImage
 ```
 
 Também dá para marcar **Permitir executar como programa** nas propriedades do arquivo e abrir com dois cliques. O AppImage **se atualiza sozinho**.
 
 #### .deb (Ubuntu, Debian e derivados)
 
-Baixe o `safelayer-editor-<versão>-linux-ubuntu-e-debian.deb` e instale:
+Baixe o `sfl-creatives-<versão>-linux-ubuntu-e-debian.deb` e instale:
 
 ```sh
-sudo apt install ./safelayer-editor-*-linux-ubuntu-e-debian.deb
+sudo apt install ./*-linux-ubuntu-e-debian.deb
 ```
 
 O app aparece no menu de aplicativos como **Safelayer Creatives**. O `.deb` avisa quando sai uma versão nova, mas ela é baixada e instalada à mão, do mesmo jeito.
 
 ### macOS (em teste)
 
-Estamos testando a Safelayer Creatives no Mac e ainda não publicamos uma versão para todo mundo. A versão de teste é para Macs com chip Apple (M1 em diante): baixe o `safelayer-editor-<versão>-macos-arm64.zip` em **Assets**, na página do **[teste para Mac](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/tag/v1.0.57-mac-teste)**. Ainda não temos a versão para Macs com Intel.
+Estamos testando a Safelayer Creatives no Mac e ainda não publicamos uma versão para todo mundo. A versão de teste é para Macs com chip Apple (M1 em diante): baixe o `.zip` (`sfl-creatives-<versão>-macos-arm64.zip`; o teste atual se chama `safelayer-editor-1.0.57-macos-arm64.zip`) em **Assets**, na página do **[teste para Mac](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/tag/v1.0.57-mac-teste)**. Ainda não temos a versão para Macs com Intel.
 
 Como o app ainda não tem a assinatura da Apple, o Mac precisa liberá-lo uma vez:
 
