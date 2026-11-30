@@ -97,19 +97,28 @@ O app aparece no menu de aplicativos como **Safelayer Creatives©**. O `.deb` av
 
 ### macOS (em teste)
 
-Estamos testando a Safelayer Creatives© no Mac e ainda não publicamos uma versão para todo mundo. A versão de teste é para Macs com chip Apple (M1 em diante): baixe o `.zip` (`sfl-creatives-<versão>-macos-arm64.zip`; o teste atual se chama `safelayer-editor-1.0.57-macos-arm64.zip`) em **Assets**, na página do **[teste para Mac](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/tag/v1.0.57-mac-teste)**. Ainda não temos a versão para Macs com Intel.
+Estamos testando a Safelayer Creatives© no Mac e ainda não publicamos uma versão para todo mundo. Baixe o `.zip` em **Assets**, na página do **[teste para Mac](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/tag/v1.0.57-mac-teste)**:
 
-Como o app ainda não tem a assinatura da Apple, o Mac precisa liberá-lo uma vez:
+| Arquivo | Para quê |
+|---|---|
+| `sfl-creatives-<versão>-macos-arm64.zip` | Macs com chip Apple (M1 em diante) |
+| `sfl-creatives-<versão>-macos-x64.zip` | Macs com processador Intel |
 
-1. Descompacte o `.zip` e arraste o **Safelayer Creatives©** para a pasta **Aplicativos**.
+> [!TIP]
+> Não sabe qual é o seu? Clique no menu da maçã → **Sobre Este Mac**. **Chip Apple M…** é o `arm64`; **Processador Intel** é o `x64`.
+
+Como o app ainda não tem a autenticação da Apple, o Mac precisa liberá-lo uma vez:
+
+1. Descompacte o `.zip` e arraste o **safelayer editor** para a pasta **Aplicativos**.
 2. Abra o **Terminal** e rode:
 
    ```sh
    xattr -cr "/Applications/safelayer editor.app"
-   codesign --force --deep --sign - "/Applications/safelayer editor.app"
    ```
 
 3. Abra o app normalmente.
+
+Sem o Terminal: tente abrir o app uma vez, vá em **Ajustes do Sistema → Privacidade e Segurança** e clique em **Abrir Mesmo Assim**.
 
 > [!IMPORTANT]
 > No Mac o app **não se atualiza sozinho**: ele avisa quando sai uma versão nova e leva você à página de download.
@@ -126,7 +135,7 @@ Todas as versões ficam em [Releases](https://github.com/bingzhanstudios/effects
 | Portátil | Windows 10 e 11, x64 | Não (só avisa) | [Página da versão](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest) |
 | AppImage | Linux, x64 | Sim | [Página da versão](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest) |
 | .deb | Ubuntu, Debian e derivados, x64 | Não (só avisa) | [Página da versão](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest) |
-| .zip (em teste) | macOS, chip Apple (M1 em diante) | Não (só avisa) | [Teste para Mac](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/tag/v1.0.57-mac-teste) |
+| .zip (em teste) | macOS, chip Apple ou Intel | Não (só avisa) | [Teste para Mac](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/tag/v1.0.57-mac-teste) |
 
 > [!TIP]
 > O link do instalador acima nunca muda: ele sempre baixa a versão mais nova. Pode mandar para quem ainda não tem o app.
@@ -171,7 +180,7 @@ Cada versão traz as notas do que mudou, na página de [Releases](https://github
 
 **Causa:** o app ainda não tem a assinatura da Apple, e o macOS bloqueia apps baixados sem ela.
 
-**Solução:** rode os dois comandos do Terminal de [macOS (em teste)](#macos-em-teste) e abra de novo.
+**Solução:** rode o comando do Terminal de [macOS (em teste)](#macos-em-teste) e abra de novo, ou use **Abrir Mesmo Assim** em Ajustes do Sistema → Privacidade e Segurança.
 
 ### A legenda automática (ou o Remover fundo) demorou na primeira vez
 
