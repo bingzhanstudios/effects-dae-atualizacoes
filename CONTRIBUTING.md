@@ -1,11 +1,11 @@
-# Guia de contribuição da Safelayer Creatives
+# Guia de contribuição da Safelayer Creatives©
 
 Se você usar IA para escrever um relato ou comentar neste repositório, leia a seção [Uso de IA](#uso-de-ia).
 
 Abaixo está como reportar problemas, sugerir funções e ajudar com textos e traduções.
 
 > [!NOTE]
-> O código-fonte da Safelayer Creatives é aberto, sob a licença GPL-3.0, e fica em [sfl-creatives/SFL-Creatives](https://github.com/sfl-creatives/SFL-Creatives). **Pull requests de código vão para lá**; abra antes uma issue aqui, para combinarmos o que entra. Relatos, sugestões e traduções continuam aqui, e decidem boa parte do que entra em cada versão.
+> O código-fonte da Safelayer Creatives© é aberto, sob a licença GPL-3.0, e fica em [sfl-creatives/SFL-Creatives](https://github.com/sfl-creatives/SFL-Creatives). **Pull requests de código vão para lá**; abra antes uma issue aqui, para combinarmos o que entra. Relatos, sugestões e traduções continuam aqui, e decidem boa parte do que entra em cada versão.
 
 ## Trabalhamos às claras
 
@@ -66,7 +66,7 @@ Ao clicar em **[New issue](https://github.com/bingzhanstudios/effects-dae-atuali
 
 **Preencha o que o modelo pede, com o máximo de detalhes.** Quanto mais informação, maior a chance de entendermos e resolvermos. Ajuda muito:
 
-- **A versão da Safelayer Creatives:** em **Configurações → Sobre**.
+- **A versão da Safelayer Creatives©:** em **Configurações → Sobre**.
 - **Instalador ou portátil.**
 - **O computador:** processador, memória e placa de vídeo (no Windows: **Configurações → Sistema → Sobre**).
 - **A versão do Windows.**

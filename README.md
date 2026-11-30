@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/capa.webp" alt="Safelayer Creatives: a arte de abertura" width="100%">
+  <img src="docs/capa.webp" alt="Safelayer Creatives©: a arte de abertura" width="100%">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
   <img alt="Gratuito" src="https://img.shields.io/badge/pre%C3%A7o-gratuito-8b5cf6?style=flat-square&labelColor=0b0b0c">
 </p>
 
-# Boas-vindas ao repositório da Safelayer Creatives
+# Boas-vindas ao repositório da Safelayer Creatives©
 
 <details>
 <summary><b>Índice</b></summary>
@@ -37,7 +37,7 @@
 
 ## O que tem aqui
 
-Este repositório guarda os **instaladores e as notas de versão** da Safelayer Creatives, o editor de imagens, vídeos e motion feito de efeitos, com quatro softwares:
+Este repositório guarda os **instaladores e as notas de versão** da Safelayer Creatives©, o editor de imagens, vídeos e motion feito de efeitos, com quatro softwares:
 
 - **Safelayer Stroke:** retícula, threshold, bitmap, neon, glifos e mais; exporta PNG e SVG na medida certa para impressão.
 - **Safelayer Cut:** linha do tempo de verdade, com efeitos, looks e transições em cada clipe, legenda automática, tradução e MP4 com som.
@@ -51,7 +51,7 @@ O app instalado lê as versões publicadas aqui e se atualiza sozinho. O código
 ## Instalar e rodar
 
 > [!NOTE]
-> A Safelayer Creatives roda no **Windows 10 e 11** (64 bits) e no **Linux** (64 bits). A versão para **macOS** ainda está em teste.
+> A Safelayer Creatives© roda no **Windows 10 e 11** (64 bits) e no **Linux** (64 bits). A versão para **macOS** ainda está em teste.
 
 ### Windows
 
@@ -59,7 +59,7 @@ O app instalado lê as versões publicadas aqui e se atualiza sozinho. O código
 
 Baixe o instalador e abra:
 
-**[⬇ Baixar a Safelayer Creatives para Windows](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest/download/safelayer-editor-instalador.exe)**
+**[⬇ Baixar a Safelayer Creatives© para Windows](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest/download/safelayer-editor-instalador.exe)**
 
 Ele instala só para o seu usuário (não pede administrador), cria o atalho no menu Iniciar e **se atualiza sozinho** a cada versão nova. É o jeito que preferimos.
 
@@ -93,15 +93,15 @@ Baixe o `sfl-creatives-<versão>-linux-ubuntu-e-debian.deb` e instale:
 sudo apt install ./*-linux-ubuntu-e-debian.deb
 ```
 
-O app aparece no menu de aplicativos como **Safelayer Creatives**. O `.deb` avisa quando sai uma versão nova, mas ela é baixada e instalada à mão, do mesmo jeito.
+O app aparece no menu de aplicativos como **Safelayer Creatives©**. O `.deb` avisa quando sai uma versão nova, mas ela é baixada e instalada à mão, do mesmo jeito.
 
 ### macOS (em teste)
 
-Estamos testando a Safelayer Creatives no Mac e ainda não publicamos uma versão para todo mundo. A versão de teste é para Macs com chip Apple (M1 em diante): baixe o `.zip` (`sfl-creatives-<versão>-macos-arm64.zip`; o teste atual se chama `safelayer-editor-1.0.57-macos-arm64.zip`) em **Assets**, na página do **[teste para Mac](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/tag/v1.0.57-mac-teste)**. Ainda não temos a versão para Macs com Intel.
+Estamos testando a Safelayer Creatives© no Mac e ainda não publicamos uma versão para todo mundo. A versão de teste é para Macs com chip Apple (M1 em diante): baixe o `.zip` (`sfl-creatives-<versão>-macos-arm64.zip`; o teste atual se chama `safelayer-editor-1.0.57-macos-arm64.zip`) em **Assets**, na página do **[teste para Mac](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/tag/v1.0.57-mac-teste)**. Ainda não temos a versão para Macs com Intel.
 
 Como o app ainda não tem a assinatura da Apple, o Mac precisa liberá-lo uma vez:
 
-1. Descompacte o `.zip` e arraste o **Safelayer Creatives** para a pasta **Aplicativos**.
+1. Descompacte o `.zip` e arraste o **Safelayer Creatives©** para a pasta **Aplicativos**.
 2. Abra o **Terminal** e rode:
 
    ```sh
@@ -135,7 +135,7 @@ Todas as versões ficam em [Releases](https://github.com/bingzhanstudios/effects
 
 ## Visão geral
 
-Criamos a Safelayer Creatives porque quem cria sozinho (posts, vídeos curtos, peças de marca) pula entre três ou quatro programas pesados para aplicar um efeito só. Aqui, cada efeito pega uma imagem, um vídeo ou um texto, oferece controles finos e exporta o resultado, com a prévia desenhada na placa de vídeo para a edição não pesar.
+Criamos a Safelayer Creatives© porque quem cria sozinho (posts, vídeos curtos, peças de marca) pula entre três ou quatro programas pesados para aplicar um efeito só. Aqui, cada efeito pega uma imagem, um vídeo ou um texto, oferece controles finos e exporta o resultado, com a prévia desenhada na placa de vídeo para a edição não pesar.
 
 Tudo roda no seu computador. A legenda automática, a tradução e o Remover fundo usam IA **no próprio computador**: o pacote de IA é baixado só na primeira vez que alguém usa e cada arquivo é conferido antes de rodar.
 
@@ -222,10 +222,10 @@ Este projeto adota o [Código de conduta](CODE_OF_CONDUCT.md) baseado no Contrib
 
 ## Licença
 
-A Safelayer Creatives é **gratuito** e de **código aberto**, sob a [GPL-3.0](LICENSE): você pode usar, estudar, mudar e compartilhar, desde que a versão que você distribuir também saia com o código aberto e sob a mesma licença. O código fica em [sfl-creatives/SFL-Creatives](https://github.com/sfl-creatives/SFL-Creatives).
+A Safelayer Creatives© é **gratuito** e de **código aberto**, sob a [GPL-3.0](LICENSE): você pode usar, estudar, mudar e compartilhar, desde que a versão que você distribuir também saia com o código aberto e sob a mesma licença. O código fica em [sfl-creatives/SFL-Creatives](https://github.com/sfl-creatives/SFL-Creatives).
 
 O que você cria com o app (imagens, vídeos, animações) é seu: não reivindicamos nenhum direito sobre isso.
 
 O nome, os logos e a arte **não** fazem parte da licença: uma versão modificada precisa de nome e visual próprios. Veja [MARCAS.md](MARCAS.md).
 
-<sub>Safelayer Creatives é a marca própria do projeto · software da Bingzhan Studio®, feito pela equipe AUREA Studio.</sub>
+<sub>Safelayer Creatives© é a marca própria do projeto · software da Bingzhan Studio®, feito pela equipe AUREA Studio.</sub>
