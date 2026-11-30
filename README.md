@@ -237,4 +237,4 @@ O que você cria com o app (imagens, vídeos, animações) é seu: não reivindi
 
 O nome, os logos e a arte **não** fazem parte da licença: uma versão modificada precisa de nome e visual próprios. Veja [MARCAS.md](MARCAS.md).
 
-<sub>Safelayer Creatives© é a marca própria do projeto · software da Bingzhan Studio®, feito pela equipe AUREA Studio.</sub>
+<sub>Safelayer Creatives© é a marca própria do projeto, software da Bingzhan Studio®, feito pela equipe AUREA Studio.</sub>
