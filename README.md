@@ -97,7 +97,7 @@ O app aparece no menu de aplicativos como **safelayer editor**. O `.deb` avisa q
 
 ### macOS (em teste)
 
-Estamos testando o safelayer editor no Mac e ainda não publicamos uma versão para todo mundo. Quando ela sair, vai estar em **Assets**, como `safelayer-editor-<versão>-macos-arm64.zip` (Macs com chip Apple, M1 em diante) ou `safelayer-editor-<versão>-macos-x64.zip` (Macs com Intel).
+Estamos testando o safelayer editor no Mac e ainda não publicamos uma versão para todo mundo. A versão de teste é para Macs com chip Apple (M1 em diante): baixe o `safelayer-editor-<versão>-macos-arm64.zip` em **Assets**, na página do **[teste para Mac](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/tag/v1.0.57-mac-teste)**. Ainda não temos a versão para Macs com Intel.
 
 Como o app ainda não tem a assinatura da Apple, o Mac precisa liberá-lo uma vez:
 
@@ -126,7 +126,7 @@ Todas as versões ficam em [Releases](https://github.com/bingzhanstudios/effects
 | Portátil | Windows 10 e 11, x64 | Não (só avisa) | [Página da versão](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest) |
 | AppImage | Linux, x64 | Sim | [Página da versão](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest) |
 | .deb | Ubuntu, Debian e derivados, x64 | Não (só avisa) | [Página da versão](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest) |
-| .zip (em teste) | macOS, chip Apple ou Intel | Não (só avisa) | Em breve |
+| .zip (em teste) | macOS, chip Apple (M1 em diante) | Não (só avisa) | [Teste para Mac](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/tag/v1.0.57-mac-teste) |
 
 > [!TIP]
 > O link do instalador acima nunca muda: ele sempre baixa a versão mais nova. Pode mandar para quem ainda não tem o app.
