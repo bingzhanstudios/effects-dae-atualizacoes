@@ -23,7 +23,7 @@
   - [macOS (em teste)](#macos-em-teste)
   - [Uma versão específica](#uma-versão-específica)
   - [Distribuições](#distribuições)
-- [Visão geral](#visão-geral)
+- [Como funciona](#como-funciona)
 - [Atualizações](#atualizações)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Recursos](#recursos)
@@ -37,12 +37,14 @@
 
 ## O que tem aqui
 
-Este repositório guarda os **instaladores e as notas de versão** da Safelayer Creatives©, o editor de imagens, vídeos e motion feito de efeitos, com quatro softwares:
+Este repositório guarda os **instaladores e as notas de versão** da Safelayer Creatives©, a suíte gratuita e de código aberto para criativos, com quatro softwares:
 
 - **Safelayer Stroke:** retícula, threshold, bitmap, neon, glifos e mais; exporta PNG e SVG na medida certa para impressão.
 - **Safelayer Cut:** linha do tempo de verdade, com efeitos, looks e transições em cada clipe, legenda automática, tradução e MP4 com som.
 - **Safelayer Motion:** marque o início e o fim e o efeito anima sozinho; curvas e exportação em vídeo.
 - **Safelayer Mark:** assets de marca, como o logo em 3D com chanfro, cromo, ouro e brilho, girando em laço; exporta PNG e vídeo.
+
+Sem assinatura e mantida por doações. Por que ela existe está na [nossa visão](https://github.com/sfl-creatives).
 
 O app instalado lê as versões publicadas aqui e se atualiza sozinho. O código-fonte é aberto, sob a licença GPL-3.0, e fica em [sfl-creatives/SFL-Creatives](https://github.com/sfl-creatives/SFL-Creatives).
 
@@ -142,9 +144,9 @@ Todas as versões ficam em [Releases](https://github.com/sfl-creatives/atualizac
 
 ---
 
-## Visão geral
+## Como funciona
 
-Criamos a Safelayer Creatives© porque quem cria sozinho (posts, vídeos curtos, peças de marca) pula entre três ou quatro programas pesados para aplicar um efeito só. Aqui, cada efeito pega uma imagem, um vídeo ou um texto, oferece controles finos e exporta o resultado, com a prévia desenhada na placa de vídeo para a edição não pesar.
+Cada efeito pega uma imagem, um vídeo ou um texto, oferece controles finos e exporta o resultado, com a prévia desenhada na placa de vídeo para a edição não pesar.
 
 Tudo roda no seu computador. A legenda automática, a tradução e o Remover fundo usam IA **no próprio computador**: o pacote de IA é baixado só na primeira vez que alguém usa e cada arquivo é conferido antes de rodar.
 
@@ -231,7 +233,7 @@ Este projeto adota o [Código de conduta](CODE_OF_CONDUCT.md) baseado no Contrib
 
 ## Licença
 
-A Safelayer Creatives© é **gratuito** e de **código aberto**, sob a [GPL-3.0](LICENSE): você pode usar, estudar, mudar e compartilhar, desde que a versão que você distribuir também saia com o código aberto e sob a mesma licença. O código fica em [sfl-creatives/SFL-Creatives](https://github.com/sfl-creatives/SFL-Creatives).
+A Safelayer Creatives© é **gratuita** e de **código aberto**, sob a [GPL-3.0](LICENSE): você pode usar, estudar, mudar e compartilhar, desde que a versão que você distribuir também saia com o código aberto e sob a mesma licença. O código fica em [sfl-creatives/SFL-Creatives](https://github.com/sfl-creatives/SFL-Creatives).
 
 O que você cria com o app (imagens, vídeos, animações) é seu: não reivindicamos nenhum direito sobre isso.
 
