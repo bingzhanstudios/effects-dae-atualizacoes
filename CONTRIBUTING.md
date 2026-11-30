@@ -5,7 +5,7 @@ Se você usar IA para escrever um relato ou comentar neste repositório, leia a 
 Abaixo está como reportar problemas, sugerir funções e ajudar com textos e traduções.
 
 > [!NOTE]
-> O código-fonte da Safelayer Creatives é aberto, sob a licença GPL-3.0, e fica em [bingzhanstudios/SFL-Creatives](https://github.com/bingzhanstudios/SFL-Creatives). **Pull requests de código vão para lá**; abra antes uma issue aqui, para combinarmos o que entra. Relatos, sugestões e traduções continuam aqui, e decidem boa parte do que entra em cada versão.
+> O código-fonte da Safelayer Creatives é aberto, sob a licença GPL-3.0, e fica em [sfl-creatives/SFL-Creatives](https://github.com/sfl-creatives/SFL-Creatives). **Pull requests de código vão para lá**; abra antes uma issue aqui, para combinarmos o que entra. Relatos, sugestões e traduções continuam aqui, e decidem boa parte do que entra em cada versão.
 
 ## Trabalhamos às claras
 

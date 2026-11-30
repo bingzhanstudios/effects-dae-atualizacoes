@@ -1,6 +1,6 @@
 # Nome, marcas e arte
 
-O **código** da Safelayer Creatives é aberto, sob a [GPL-3.0](LICENSE), e fica em [bingzhanstudios/SFL-Creatives](https://github.com/bingzhanstudios/SFL-Creatives): você pode usar, estudar, mudar e compartilhar, desde que a versão que você distribuir também saia com o código aberto e sob a mesma licença.
+O **código** da Safelayer Creatives é aberto, sob a [GPL-3.0](LICENSE), e fica em [sfl-creatives/SFL-Creatives](https://github.com/sfl-creatives/SFL-Creatives): você pode usar, estudar, mudar e compartilhar, desde que a versão que você distribuir também saia com o código aberto e sob a mesma licença.
 
 A **Safelayer** é a marca própria do projeto, com nome e identidade dela. Quem faz o projeto é a equipe da **Bingzhan Studio®**, a empresa que responde por ele e que detém os direitos sobre a marca.
 

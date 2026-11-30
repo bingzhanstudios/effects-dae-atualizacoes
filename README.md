@@ -44,7 +44,7 @@ Este repositório guarda os **instaladores e as notas de versão** da Safelayer 
 - **Safelayer Motion:** marque o início e o fim e o efeito anima sozinho; curvas e exportação em vídeo.
 - **Safelayer Mark:** assets de marca, como o logo em 3D com chanfro, cromo, ouro e brilho, girando em laço; exporta PNG e vídeo.
 
-O app instalado lê as versões publicadas aqui e se atualiza sozinho. O código-fonte é aberto, sob a licença GPL-3.0, e fica em [bingzhanstudios/SFL-Creatives](https://github.com/bingzhanstudios/SFL-Creatives).
+O app instalado lê as versões publicadas aqui e se atualiza sozinho. O código-fonte é aberto, sob a licença GPL-3.0, e fica em [sfl-creatives/SFL-Creatives](https://github.com/sfl-creatives/SFL-Creatives).
 
 ---
 
@@ -200,7 +200,7 @@ Ficamos felizes com cada relato e sugestão: é deles que sai cada versão.
 
 **ANTES de abrir uma issue**, leia o [guia de contribuição](CONTRIBUTING.md) para o seu relato chegar com tudo o que precisamos.
 
-Quer mexer no código? Ele fica em [bingzhanstudios/SFL-Creatives](https://github.com/bingzhanstudios/SFL-Creatives), e é lá que os pull requests entram.
+Quer mexer no código? Ele fica em [sfl-creatives/SFL-Creatives](https://github.com/sfl-creatives/SFL-Creatives), e é lá que os pull requests entram.
 
 ## Falar com a equipe
 
@@ -222,7 +222,7 @@ Este projeto adota o [Código de conduta](CODE_OF_CONDUCT.md) baseado no Contrib
 
 ## Licença
 
-A Safelayer Creatives é **gratuito** e de **código aberto**, sob a [GPL-3.0](LICENSE): você pode usar, estudar, mudar e compartilhar, desde que a versão que você distribuir também saia com o código aberto e sob a mesma licença. O código fica em [bingzhanstudios/SFL-Creatives](https://github.com/bingzhanstudios/SFL-Creatives).
+A Safelayer Creatives é **gratuito** e de **código aberto**, sob a [GPL-3.0](LICENSE): você pode usar, estudar, mudar e compartilhar, desde que a versão que você distribuir também saia com o código aberto e sob a mesma licença. O código fica em [sfl-creatives/SFL-Creatives](https://github.com/sfl-creatives/SFL-Creatives).
 
 O que você cria com o app (imagens, vídeos, animações) é seu: não reivindicamos nenhum direito sobre isso.
 
