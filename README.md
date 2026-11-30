@@ -6,6 +6,8 @@
   <a href="https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest"><img alt="Versão" src="https://img.shields.io/github/v/release/bingzhanstudios/effects-dae-atualizacoes?label=vers%C3%A3o&style=flat-square&color=c6ff00&labelColor=0b0b0c"></a>
   <a href="https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/bingzhanstudios/effects-dae-atualizacoes/total?label=downloads&style=flat-square&labelColor=0b0b0c"></a>
   <img alt="Windows 10 e 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-informational?style=flat-square&labelColor=0b0b0c">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-AppImage%20%7C%20.deb-informational?style=flat-square&labelColor=0b0b0c">
+  <img alt="macOS em teste" src="https://img.shields.io/badge/macOS-em%20teste-informational?style=flat-square&labelColor=0b0b0c">
   <img alt="Gratuito" src="https://img.shields.io/badge/pre%C3%A7o-gratuito-8b5cf6?style=flat-square&labelColor=0b0b0c">
 </p>
 
@@ -16,8 +18,10 @@
 
 - [O que tem aqui](#o-que-tem-aqui)
 - [Instalar e rodar](#instalar-e-rodar)
-  - [Instalador (recomendado)](#instalador-recomendado)
-  - [Outros jeitos de instalar](#outros-jeitos-de-instalar)
+  - [Windows](#windows)
+  - [Linux](#linux)
+  - [macOS (em teste)](#macos-em-teste)
+  - [Uma versão específica](#uma-versão-específica)
   - [Distribuições](#distribuições)
 - [Visão geral](#visão-geral)
 - [Atualizações](#atualizações)
@@ -47,9 +51,11 @@ O app instalado lê as versões publicadas aqui e se atualiza sozinho. O código
 ## Instalar e rodar
 
 > [!NOTE]
-> O safelayer editor precisa do Windows 10 ou 11, 64 bits.
+> O safelayer editor roda no **Windows 10 e 11** (64 bits) e no **Linux** (64 bits). A versão para **macOS** ainda está em teste.
 
-### Instalador (recomendado)
+### Windows
+
+#### Instalador (recomendado)
 
 Baixe o instalador e abra:
 
@@ -57,16 +63,58 @@ Baixe o instalador e abra:
 
 Ele instala só para o seu usuário (não pede administrador), cria o atalho no menu Iniciar e **se atualiza sozinho** a cada versão nova. É o jeito que preferimos.
 
-### Outros jeitos de instalar
-
 #### Portátil
 
-Para rodar sem instalar (pendrive, computador sem permissão para instalar), baixe o `safelayer-editor-<versão>-portatil.exe` na página da [versão mais nova](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest), em **Assets**, e abra.
+Para rodar sem instalar (pendrive, computador sem permissão para instalar), baixe o `safelayer-editor-<versão>-windows-10-e-11-portatil.exe` na página da [versão mais nova](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest), em **Assets**, e abra.
 
 > [!IMPORTANT]
 > O portátil **não se atualiza sozinho**: ele avisa quando sai uma versão nova e leva você à página de download.
 
-#### Uma versão específica
+### Linux
+
+Na página da [versão mais nova](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest), em **Assets**, escolha um dos dois:
+
+#### AppImage (qualquer distribuição, recomendado)
+
+Baixe o `safelayer-editor-<versão>-linux.AppImage`, dê permissão de execução e abra:
+
+```sh
+chmod +x safelayer-editor-*-linux.AppImage
+./safelayer-editor-*-linux.AppImage
+```
+
+Também dá para marcar **Permitir executar como programa** nas propriedades do arquivo e abrir com dois cliques. O AppImage **se atualiza sozinho**.
+
+#### .deb (Ubuntu, Debian e derivados)
+
+Baixe o `safelayer-editor-<versão>-linux-ubuntu-e-debian.deb` e instale:
+
+```sh
+sudo apt install ./safelayer-editor-*-linux-ubuntu-e-debian.deb
+```
+
+O app aparece no menu de aplicativos como **safelayer editor**. O `.deb` avisa quando sai uma versão nova, mas ela é baixada e instalada à mão, do mesmo jeito.
+
+### macOS (em teste)
+
+Estamos testando o safelayer editor no Mac e ainda não publicamos uma versão para todo mundo. Quando ela sair, vai estar em **Assets**, como `safelayer-editor-<versão>-macos-arm64.zip` (Macs com chip Apple, M1 em diante) ou `safelayer-editor-<versão>-macos-x64.zip` (Macs com Intel).
+
+Como o app ainda não tem a assinatura da Apple, o Mac precisa liberá-lo uma vez:
+
+1. Descompacte o `.zip` e arraste o **safelayer editor** para a pasta **Aplicativos**.
+2. Abra o **Terminal** e rode:
+
+   ```sh
+   xattr -cr "/Applications/safelayer editor.app"
+   codesign --force --deep --sign - "/Applications/safelayer editor.app"
+   ```
+
+3. Abra o app normalmente.
+
+> [!IMPORTANT]
+> No Mac o app **não se atualiza sozinho**: ele avisa quando sai uma versão nova e leva você à página de download.
+
+### Uma versão específica
 
 Todas as versões ficam em [Releases](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases). Abra a versão e baixe em **Assets**.
 
@@ -76,6 +124,9 @@ Todas as versões ficam em [Releases](https://github.com/bingzhanstudios/effects
 |---|---|---|---|
 | Instalador | Windows 10 e 11, x64 | Sim | [Baixar](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest/download/safelayer-editor-instalador.exe) |
 | Portátil | Windows 10 e 11, x64 | Não (só avisa) | [Página da versão](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest) |
+| AppImage | Linux, x64 | Sim | [Página da versão](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest) |
+| .deb | Ubuntu, Debian e derivados, x64 | Não (só avisa) | [Página da versão](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest) |
+| .zip (em teste) | macOS, chip Apple ou Intel | Não (só avisa) | Em breve |
 
 > [!TIP]
 > O link do instalador acima nunca muda: ele sempre baixa a versão mais nova. Pode mandar para quem ainda não tem o app.
@@ -109,6 +160,18 @@ Cada versão traz as notas do que mudou, na página de [Releases](https://github
 **Causa:** o instalador ainda não tem assinatura digital, e o SmartScreen avisa sobre todo programa novo sem assinatura.
 
 **Solução:** clique em **Mais informações** → **Executar assim mesmo**. Baixe sempre por este repositório.
+
+### O Linux não abre o AppImage
+
+**Causa:** o arquivo ainda não tem permissão de execução, ou falta a biblioteca FUSE, que o AppImage usa.
+
+**Solução:** rode `chmod +x` no arquivo (veja [Linux](#linux)). Se ainda não abrir, instale o FUSE (no Ubuntu 22.04 em diante, `sudo apt install libfuse2`) ou use o `.deb`.
+
+### O Mac diz que o app "está danificado" ou que "não pode ser aberto"
+
+**Causa:** o app ainda não tem a assinatura da Apple, e o macOS bloqueia apps baixados sem ela.
+
+**Solução:** rode os dois comandos do Terminal de [macOS (em teste)](#macos-em-teste) e abra de novo.
 
 ### A legenda automática (ou o Remover fundo) demorou na primeira vez
 
