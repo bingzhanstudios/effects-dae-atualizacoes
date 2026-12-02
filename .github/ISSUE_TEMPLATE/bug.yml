@@ -35,6 +35,12 @@ body:
       label: Windows
       placeholder: "Windows 11 23H2"
   - type: textarea
+    id: computador
+    attributes:
+      label: Computador
+      description: O app preenche sozinho (Ajuda → Suporte), se você deixar. Ajuda a saber se o problema é de uma peça ou de um computador só.
+      render: text
+  - type: textarea
     id: passos
     attributes:
       label: Passo a passo
