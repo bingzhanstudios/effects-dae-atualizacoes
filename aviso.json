@@ -1,0 +1,9 @@
+{
+  "ativo": false,
+  "id": "exemplo-2026-12",
+  "tipo": "correcao",
+  "titulo": "Correção a caminho:",
+  "texto": "vamos lançar um patch rápido em 05/12 para o travamento na exportação em 4K.",
+  "ate": "2026-12-06",
+  "link": "https://github.com/sfl-creatives/atualizacoes/issues"
+}
