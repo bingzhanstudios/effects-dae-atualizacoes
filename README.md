@@ -11,6 +11,10 @@
   <img alt="Gratuito" src="https://img.shields.io/badge/pre%C3%A7o-gratuito-8b5cf6?style=flat-square&labelColor=0b0b0c">
 </p>
 
+<p align="center">
+  <a href="docs/i18n/README.en.md">English</a> | <a href="docs/i18n/README.ja.md">日本語</a> | <a href="docs/i18n/README.zh-CN.md">简体中文</a> | <a href="docs/i18n/README.zh-TW.md">繁體中文</a> | <a href="docs/i18n/README.ko.md">한국어</a> | <a href="docs/i18n/README.es.md">Español</a> | <a href="docs/i18n/README.fr.md">Français</a> | <a href="docs/i18n/README.it.md">Italiano</a> | <a href="docs/i18n/README.vi.md">Tiếng Việt</a> | <b>Português</b> | <a href="docs/i18n/README.th.md">ไทย</a> | <a href="docs/i18n/README.tr.md">Türkçe</a>
+</p>
+
 # Boas-vindas ao repositório da Safelayer Creatives©
 
 <details>
@@ -37,16 +41,19 @@
 
 ## O que tem aqui
 
-Este repositório guarda os **instaladores e as notas de versão** da Safelayer Creatives©, a suíte gratuita e de código aberto para criativos, com quatro softwares:
+Este repositório guarda os **instaladores e as notas de versão** da Safelayer Creatives©, a suíte gratuita e de código aberto para criativos.
+
+Hoje está no ar o **Safelayer Cut**, o editor de vídeo: linha do tempo de verdade, com efeitos, looks e transições em cada clipe, recorte com IA, legenda automática, tradução e MP4 com som.
+
+Os outros três softwares da suíte estão em preparação:
 
 - **Safelayer Stroke:** retícula, threshold, bitmap, neon, glifos e mais; exporta PNG e SVG na medida certa para impressão.
-- **Safelayer Cut:** linha do tempo de verdade, com efeitos, looks e transições em cada clipe, legenda automática, tradução e MP4 com som.
 - **Safelayer Motion:** marque o início e o fim e o efeito anima sozinho; curvas e exportação em vídeo.
 - **Safelayer Mark:** assets de marca, como o logo em 3D com chanfro, cromo, ouro e brilho, girando em laço; exporta PNG e vídeo.
 
 Sem assinatura e mantida por doações. Por que ela existe está na [nossa visão](https://github.com/sfl-creatives).
 
-O app instalado lê as versões publicadas aqui e se atualiza sozinho. O código-fonte é aberto, sob a licença GPL-3.0, e fica em [sfl-creatives/SFL-Creatives](https://github.com/sfl-creatives/SFL-Creatives).
+O app instalado lê as versões publicadas aqui e se atualiza. O código-fonte é aberto, sob a licença GPL-3.0, e fica em [sfl-creatives/SFL-Creatives](https://github.com/sfl-creatives/SFL-Creatives).
 
 ---
 
@@ -63,14 +70,14 @@ Baixe o instalador e abra:
 
 **[⬇ Baixar a Safelayer Creatives© para Windows](https://github.com/sfl-creatives/atualizacoes/releases/latest/download/safelayer-editor-instalador.exe)**
 
-Ele instala só para o seu usuário (não pede administrador), cria o atalho no menu Iniciar e **se atualiza sozinho** a cada versão nova. É o jeito que preferimos.
+Ele instala só para o seu usuário (não pede administrador), cria o atalho no menu Iniciar e **se atualiza** a cada versão nova. É o jeito que preferimos.
 
 #### Portátil
 
 Para rodar sem instalar (pendrive, computador sem permissão para instalar), baixe o `sfl-creatives-<versão>-windows-10-e-11-portatil.exe` na página da [versão mais nova](https://github.com/sfl-creatives/atualizacoes/releases/latest), em **Assets**, e abra.
 
 > [!IMPORTANT]
-> O portátil **não se atualiza sozinho**: ele avisa quando sai uma versão nova e leva você à página de download.
+> O portátil **não se atualiza**: ele avisa quando sai uma versão nova e leva você à página de download.
 
 ### Linux
 
@@ -78,14 +85,14 @@ Na página da [versão mais nova](https://github.com/sfl-creatives/atualizacoes/
 
 #### AppImage (qualquer distribuição, recomendado)
 
-Baixe o `sfl-creatives-<versão>-linux.AppImage` (até a 1.0.57, `safelayer-editor-<versão>-linux.AppImage`), dê permissão de execução e abra:
+Baixe o `sfl-creatives-<versão>-linux.AppImage`, dê permissão de execução e abra:
 
 ```sh
 chmod +x *-linux.AppImage
 ./*-linux.AppImage
 ```
 
-Também dá para marcar **Permitir executar como programa** nas propriedades do arquivo e abrir com dois cliques. O AppImage **se atualiza sozinho**.
+Também dá para marcar **Permitir executar como programa** nas propriedades do arquivo e abrir com dois cliques. O AppImage **se atualiza**.
 
 #### .deb (Ubuntu, Debian e derivados)
 
@@ -107,7 +114,7 @@ Estamos testando a Safelayer Creatives© no Mac e ainda não publicamos uma vers
 | `sfl-creatives-<versão>-macos-x64.zip` | Macs com processador Intel |
 
 > [!TIP]
-> Não sabe qual é o seu? Clique no menu da maçã → **Sobre Este Mac**. **Chip Apple M…** é o `arm64`; **Processador Intel** é o `x64`.
+> Não sabe qual é o seu? Clique no menu da maçã e em **Sobre Este Mac**. **Chip Apple M…** é o `arm64`; **Processador Intel** é o `x64`.
 
 Como o app ainda não tem a autenticação da Apple, o Mac precisa liberá-lo uma vez:
 
@@ -120,10 +127,10 @@ Como o app ainda não tem a autenticação da Apple, o Mac precisa liberá-lo um
 
 3. Abra o app normalmente.
 
-Sem o Terminal: tente abrir o app uma vez, vá em **Ajustes do Sistema → Privacidade e Segurança** e clique em **Abrir Mesmo Assim**.
+Sem o Terminal: tente abrir o app uma vez, vá em **Ajustes do Sistema**, **Privacidade e Segurança**, e clique em **Abrir Mesmo Assim**.
 
 > [!IMPORTANT]
-> No Mac o app **não se atualiza sozinho**: ele avisa quando sai uma versão nova e leva você à página de download.
+> No Mac o app **não se atualiza**: ele avisa quando sai uma versão nova e leva você à página de download.
 
 ### Uma versão específica
 
@@ -131,7 +138,7 @@ Todas as versões ficam em [Releases](https://github.com/sfl-creatives/atualizac
 
 ### Distribuições
 
-| Distribuição | Sistema | Se atualiza sozinho | Link |
+| Distribuição | Sistema | Se atualiza | Link |
 |---|---|---|---|
 | Instalador | Windows 10 e 11, x64 | Sim | [Baixar](https://github.com/sfl-creatives/atualizacoes/releases/latest/download/safelayer-editor-instalador.exe) |
 | Portátil | Windows 10 e 11, x64 | Não (só avisa) | [Página da versão](https://github.com/sfl-creatives/atualizacoes/releases/latest) |
@@ -146,11 +153,11 @@ Todas as versões ficam em [Releases](https://github.com/sfl-creatives/atualizac
 
 ## Como funciona
 
-Cada efeito pega uma imagem, um vídeo ou um texto, oferece controles finos e exporta o resultado, com a prévia desenhada na placa de vídeo para a edição não pesar.
+Cada efeito pega uma imagem, um vídeo ou um texto, oferece controles finos e exporta o resultado, com a prévia desenhada na placa de vídeo para a edição não pesar. Cada vídeo ganha uma versão leve, feita no seu computador, para a prévia tocar e pular sem travar; a exportação usa sempre o arquivo original.
 
-Tudo roda no seu computador. A legenda automática, a tradução e o Remover fundo usam IA **no próprio computador**: o pacote de IA é baixado só na primeira vez que alguém usa e cada arquivo é conferido antes de rodar.
+Tudo roda no seu computador. A legenda automática, a tradução, o Remover fundo e o recorte de objetos usam IA **no próprio computador**: cada modelo é baixado só na primeira vez que alguém usa e cada arquivo é conferido antes de rodar.
 
-Os seus trabalhos ficam em **Projetos**, em cada software, e se salvam sozinhos a cada mudança. Ao fechar, o app sempre pergunta antes.
+Os seus trabalhos ficam em **Projetos** e se salvam sozinhos a cada mudança. Ao fechar, o app sempre pergunta antes. Fechar a tela de início no X guarda o app na bandeja do sistema, perto do relógio; para fechar de vez, use **Sair**.
 
 O app está em português, inglês e espanhol.
 
@@ -158,7 +165,7 @@ O app está em português, inglês e espanhol.
 
 ## Atualizações
 
-A versão instalada procura atualização **ao abrir e a cada 6 horas**, baixa em segundo plano e avisa quando está pronta. Dá para desligar em **Configurações → Atualizações → Procurar sozinho**. A busca fala só com o GitHub, por HTTPS, e não envia nada sobre você.
+A versão instalada procura atualização **ao abrir, a cada 10 minutos e quando você volta para o app**. Quando sai uma versão nova, o botão **Abrir** da tela de início vira **Atualizar**: ela baixa em segundo plano enquanto você segue usando, e depois é só apertar **Reiniciar**. Dá para desligar a busca em **Configurações**, **Atualizações**, **Procurar sozinho**. A busca fala só com o GitHub, por HTTPS, e não envia nada sobre você.
 
 Cada versão traz as notas do que mudou, na página de [Releases](https://github.com/sfl-creatives/atualizacoes/releases) e dentro do app.
 
@@ -170,7 +177,7 @@ Cada versão traz as notas do que mudou, na página de [Releases](https://github
 
 **Causa:** o instalador ainda não tem assinatura digital, e o SmartScreen avisa sobre todo programa novo sem assinatura.
 
-**Solução:** clique em **Mais informações** → **Executar assim mesmo**. Baixe sempre por este repositório.
+**Solução:** clique em **Mais informações** e em **Executar assim mesmo**. Baixe sempre por este repositório.
 
 ### O Linux não abre o AppImage
 
@@ -182,17 +189,17 @@ Cada versão traz as notas do que mudou, na página de [Releases](https://github
 
 **Causa:** o app ainda não tem a assinatura da Apple, e o macOS bloqueia apps baixados sem ela.
 
-**Solução:** rode o comando do Terminal de [macOS (em teste)](#macos-em-teste) e abra de novo, ou use **Abrir Mesmo Assim** em Ajustes do Sistema → Privacidade e Segurança.
+**Solução:** rode o comando do Terminal de [macOS (em teste)](#macos-em-teste) e abra de novo, ou use **Abrir Mesmo Assim** em Ajustes do Sistema, Privacidade e Segurança.
 
-### A legenda automática (ou o Remover fundo) demorou na primeira vez
+### A legenda automática (ou o recorte com IA) demorou na primeira vez
 
-**Causa:** na primeira vez, o app baixa o pacote de IA (cerca de 27 MB) e confere cada arquivo.
+**Causa:** na primeira vez, o app baixa o modelo de IA e confere cada arquivo.
 
 **Solução:** espere terminar; das próximas vezes ele já está no computador e abre na hora.
 
 ### Usei o portátil e não recebi a versão nova
 
-**Causa:** o portátil não se atualiza sozinho.
+**Causa:** o portátil não se atualiza.
 
 **Solução:** baixe a versão nova na página de [Releases](https://github.com/sfl-creatives/atualizacoes/releases/latest) ou passe a usar o [instalador](#instalador-recomendado).
 
